@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "stillhere:block/corn_lower"
+    },
+    "half=upper": {
+      "model": "stillhere:block/corn_upper"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "drone": {
+    "sounds": [
+      {
+        "name": "stillhere:drone"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.drone"
+  },
+  "whisper": {
+    "sounds": [
+      {
+        "name": "stillhere:whisper"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.whisper"
+  },
+  "knock": {
+    "sounds": [
+      {
+        "name": "stillhere:knock"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.knock"
+  },
+  "scream": {
+    "sounds": [
+      {
+        "name": "stillhere:scream"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.scream"
+  },
+  "musicbox": {
+    "sounds": [
+      {
+        "name": "stillhere:musicbox"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.musicbox"
+  },
+  "heartbeat": {
+    "sounds": [
+      {
+        "name": "stillhere:heartbeat"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.heartbeat"
+  },
+  "glitch": {
+    "sounds": [
+      {
+        "name": "stillhere:glitch"
+      }
+    ],
+    "subtitle": "subtitles.stillhere.glitch"
+  }
+}
